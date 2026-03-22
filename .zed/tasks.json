@@ -1,0 +1,7 @@
+[
+  {
+    "label": "Live Server",
+    "command": "browser-sync start --server --files '**/*'",
+    "reveal": "always"
+  }
+]
